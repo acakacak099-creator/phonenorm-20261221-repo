@@ -1,0 +1,10 @@
+Standing rule from the user: work every free make.fun bounty (skip paid
+ones), following scout, research the rules, build fresh code, test and
+mock-judge, verify all checks green, then submit and learn. Work
+autonomously and report only results.
+
+This entry: Fastest Phone Normalizer. Read the kit RULES.txt first,
+verify the bounty is free and open, then build a fresh Node 22 program
+that normalizes messy international phone numbers to E.164 exactly as
+the kit's seven steps and 46-code table define, fastest among entries
+that pass every hidden test.
